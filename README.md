@@ -22,13 +22,18 @@ UdupiVista is a tourism website designed to help visitors explore Udupi, Karnata
 ## 📂 Project Structure
 
 ```text
-UdupiVista/
-├── index.html
+Travel_Itinerary/
 ├── pages/
+│   ├── about.html
+│   ├── places.html
+│   ├── food.html
+│   └── ...
 ├── assets/
 │   ├── images/
 │   ├── videos/
 │   └── audio/
+├── index.html
+└── README.md
 ```
 
 ## 🚀 Getting Started
