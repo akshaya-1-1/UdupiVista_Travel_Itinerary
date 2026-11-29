@@ -29,8 +29,6 @@ UdupiVista/
 │   ├── images/
 │   ├── videos/
 │   └── audio/
-├── css/
-└── js/
 ```
 
 ## 🚀 Getting Started
