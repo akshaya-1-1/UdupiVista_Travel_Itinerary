@@ -55,7 +55,4 @@ To promote tourism in Udupi by providing visitors with useful travel information
 
 [GitHub Profile](https://github.com/akshaya-1-1)
 
----
-
-*Discover Udupi, experience its culture, and explore its beauty!* 🌊
 
