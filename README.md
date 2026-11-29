@@ -1,21 +1,61 @@
-# Travel Itinerary – UdupiVista
 
-A static multi-page travel guide and itinerary website focused on Udupi.
+# 🌴 UdupiVista – Explore the Beauty of Udupi
 
-## Project structure
+UdupiVista is a tourism website designed to help visitors explore Udupi, Karnataka. It provides information about popular tourist attractions, local cuisine, accommodation, transportation and travel planning.
 
-- `index.html` – home page
-- `pages/` – remaining website pages
-- `assets/images/` – image assets
-- `assets/videos/` – video assets
-- `assets/audio/` – audio assets
+## ✨ Features
 
-## Run locally
+- **Tourist Attractions:** Explore popular destinations in Udupi.
+- **Local Cuisine:** Discover traditional Udupi food and specialties.
+- **Accommodation:** Browse hotels, resorts and homestays.
+- **Travel Planner:** Plan your visit and explore travel options.
+- **Transportation:** Get information about transportation.
+- **User Authentication:** Login and registration pages.
+- **Feedback:** Share your feedback and experience.
 
-Open `index.html` in a browser, or serve this folder with a local static web server.
+## 🛠️ Technologies Used
 
-> This is a static HTML/CSS/JavaScript project. External fonts, icon libraries, maps and other third-party resources may require an internet connection.
+- HTML5
+- CSS3
+- JavaScript
 
-## Notes
+## 📂 Project Structure
 
-The unrelated `w9` registration wizard files were intentionally excluded from this project. Git metadata was also excluded from this ZIP; keep your existing local Git repository and copy the organized files into it to preserve commit history.
+```text
+UdupiVista/
+├── index.html
+├── pages/
+├── assets/
+│   ├── images/
+│   ├── videos/
+│   └── audio/
+├── css/
+└── js/
+```
+
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_REPOSITORY_URL
+   ```
+
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Explore UdupiVista!
+
+## 🎯 Objective
+
+To promote tourism in Udupi by providing visitors with useful travel information and an easy way to explore the region.
+
+## 👩‍💻 Author
+
+**Akshaya C Rao**
+
+[GitHub Profile](https://github.com/akshaya-1-1)
+
+---
+
+*Discover Udupi, experience its culture, and explore its beauty!* 🌊
+
